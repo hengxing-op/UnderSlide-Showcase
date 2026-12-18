@@ -1,22 +1,22 @@
 # UnderSlide
 
-**A slide reader for students studying in a second language**
+**Understand lectures, one slide at a time.**
 
 I’m [Hengxing Qi](https://github.com/hengxing-op), the creator and developer of [UnderSlide](https://underslide.com/). I started the project in July 2026. I wanted students to be able to check a diagram or a line of reasoning on the original slide while reading an explanation.
 
 [Explore the demo](https://underslide.com/demo) · [About the project](https://underslide.com/about) · [Sources and licences](https://underslide.com/demo?credits=all)
 
-## Read a survival curve
+## How many cells can you see?
 
-On [slide 9 of Survival Analysis](https://underslide.com/demo?lecture=survival-analysis&page=9), a cross marks the end of follow-up for one participant. Why does the curve stay flat there? The explanation sits beside the graph so you can check the distinction between a censor mark and an event.
+Compare the microscope image on [slide 4 of the machine learning lecture](https://underslide.com/demo?lecture=machine-learning&page=4) with the white regions on the right. If two cells touch, the software may count them as one. The explanation stays beside the slide so you can check the boundaries yourself.
 
-[![UnderSlide showing a Kaplan–Meier curve and the explanation beside it](images/slide-reader.png)](https://underslide.com/demo?lecture=survival-analysis&page=9)
+[![UnderSlide showing a microscopy image, a segmentation mask and the explanation beside the slide](images/slide-reader.png)](https://underslide.com/demo?lecture=machine-learning&page=4)
 
 ## Trace an idea back to its source
 
-Open the [Lecture Map](https://underslide.com/demo?lecture=survival-analysis&page=9&view=logic). Under **Build a survival curve**, select **p. 9** to return to the graph. I added these page references to every sentence in the map and carried the same navigation through to exam review, flashcards and practice questions.
+Open the [Lecture Map](https://underslide.com/demo?lecture=machine-learning&page=4&view=logic). Under **From image to labelled object**, select **p. 4** to return to the microscope image. I added these page references to every sentence in the map and carried the same navigation through to exam review, flashcards and practice questions.
 
-[![Lecture Map for Survival Analysis showing a clickable source page after each sentence](images/lecture-map.png)](https://underslide.com/demo?lecture=survival-analysis&page=9&view=logic)
+[![Machine learning lecture map with a source link after each sentence](images/lecture-map.png)](https://underslide.com/demo?lecture=machine-learning&page=4&view=logic)
 
 ## What I built
 
@@ -32,4 +32,4 @@ I started the reader in July 2026. In December 2026, I published the guest libra
 
 ## Teaching material credits
 
-The survival analysis example adapts material from Hugo D. Hoffmann Santos, [*Análise de Sobrevida*](https://doi.org/10.5281/zenodo.1205078), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I adapted the presentation for an English-language lecture and added the explanations and source links. The [lecture credits](https://underslide.com/demo?credits=all) list individual sources and licences.
+I adapted the microscopy figures from [*Introduction to Machine Learning*](https://zenodo.org/records/15348199) by Robert Haase and colleagues, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I arranged the figures side by side and added the explanation and source links. The [lecture credits](https://underslide.com/demo?credits=all) list individual sources and licences.
