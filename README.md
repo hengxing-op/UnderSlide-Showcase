@@ -1,6 +1,6 @@
 # UnderSlide
 
-**Understand lectures, one slide at a time.**
+Understand your lectures, **page by page.**
 
 I’m [Hengxing Qi](https://github.com/hengxing-op), the creator and developer of [UnderSlide](https://underslide.com/). I started the project in July 2026. I wanted students to be able to check a diagram or a line of reasoning on the original slide while reading an explanation.
 
