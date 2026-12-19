@@ -22,7 +22,7 @@ Open the [Lecture Map](https://underslide.com/demo?lecture=machine-learning&page
 
 - **Reader.** I designed and implemented the interface in TypeScript, React and Next.js. Students can annotate the original slide, edit their notes and move between study tools.
 - **Lecture library.** I adapted open teaching materials into 10 demo lectures with 200 slides, including biostatistics, genetics and machine learning. The guest demo uses prepared explanations and requires no account.
-- **PDF trial.** I built a separate, limited AI trial. PDF.js extracts text in the browser. After the student reviews and confirms it, the service sends that text to Cloudflare Workers AI for page explanations. The PDF stays on the device.
+- **PDF trial.** I built a preview so students can check the text extracted from each page before requesting explanations. The PDF stays on their device. Only the text they confirm goes to Cloudflare. [Privacy notice](https://underslide.com/en/privacy)
 
 ## Project history
 
