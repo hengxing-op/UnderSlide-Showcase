@@ -2,33 +2,35 @@
 
 Understand your lectures, **page by page.**
 
-I’m [Hengxing Qi](https://github.com/hengxing-op), the creator and developer of [UnderSlide](https://underslide.com/). I started the project in July 2026. I wanted students to be able to check a diagram or a line of reasoning on the original slide while reading an explanation.
+I’m [Hengxing Qi](https://github.com/hengxing-op), the creator and developer of [UnderSlide](https://underslide.com/). I started building the website in July 2026 so students could read an explanation while keeping the original lecture slide in view.
 
-[Explore the demo](https://underslide.com/demo) · [About the project](https://underslide.com/about) · [Sources and licences](https://underslide.com/demo?credits=all)
+[Explore the demo](https://underslide.com/demo) · [About the Author](https://underslide.com/about) · [Sources and licences](https://underslide.com/demo?credits=all)
 
-## How many cells can you see?
+## Try the reader
 
-Compare the microscope image on [slide 4 of the machine learning lecture](https://underslide.com/demo?lecture=machine-learning&page=4) with the white regions on the right. If two cells touch, the software may count them as one. The explanation stays beside the slide so you can check the boundaries yourself.
+Open [slide 4 of the machine learning lecture](https://underslide.com/demo?lecture=machine-learning&page=4). Compare the microscope image on the left with the white regions on the right. The explanation shows how two touching cells can be counted as one.
 
-[![UnderSlide showing a microscopy image, a segmentation mask and the explanation beside the slide](images/slide-reader.png)](https://underslide.com/demo?lecture=machine-learning&page=4)
+[![The slide reader pairs a microscopy image and its segmentation mask with a written explanation](images/slide-reader.png)](https://underslide.com/demo?lecture=machine-learning&page=4)
 
-## Trace an idea back to its source
+## Follow an idea through the lecture
 
-Open the [Lecture Map](https://underslide.com/demo?lecture=machine-learning&page=4&view=logic). Under **From image to labelled object**, select **p. 4** to return to the microscope image. I added these page references to every sentence in the map and carried the same navigation through to exam review, flashcards and practice questions.
+The [Lecture Map](https://underslide.com/demo?lecture=machine-learning&page=4&view=logic) connects the steps from identifying cells to making predictions. Each sentence links to its source slide. Under **What does one row represent?**, select **p. 4** to check the image, then **Back to your place** to return to the map.
 
-[![Machine learning lecture map with a source link after each sentence](images/lecture-map.png)](https://underslide.com/demo?lecture=machine-learning&page=4&view=logic)
+[![The Lecture Map groups related ideas and links each sentence to a slide](images/lecture-map.png)](https://underslide.com/demo?lecture=machine-learning&page=4&view=logic)
 
 ## What I built
 
-- **Reader.** I designed and implemented the interface in TypeScript, React and Next.js. Students can annotate the original slide, edit their notes and move between study tools.
-- **Lecture library.** I adapted open teaching materials into 10 demo lectures with 200 slides, including biostatistics, genetics and machine learning. The guest demo uses prepared explanations and requires no account.
-- **PDF trial.** I built a preview so students can check the text extracted from each page before requesting explanations. The PDF stays on their device. Only the text they confirm goes to Cloudflare. [Privacy notice](https://underslide.com/en/privacy)
+- **Reader and study tools.** I designed and built the interface in TypeScript, React and Next.js. Students can annotate slides, edit notes, organise ideas with lecture maps and review notes, and test themselves with flashcards and practice questions.
+- **Guest library.** I adapted open teaching materials into 10 demo lectures with 200 slides. Visitors can explore all ten lectures and their study tools without signing in.
+- **Personal courses.** I added support for PowerPoint and PDF files. Signed-in students can generate explanations and study tools, then return to their saved slides, notes and progress.
 
-## Project history
+[![UnderSlide homepage with options to explore the demo or use your own slides](images/homepage.png)](https://underslide.com/)
 
-I started the reader in July 2026. In December 2026, I published the guest library and added the PDF trial. This repository documents the public website. I maintain the application code privately.
+## Using your own slides
 
-[![UnderSlide home page with links to the course library and PDF trial](images/homepage.png)](https://underslide.com/)
+Choosing a file within the page limits starts processing automatically. The original file stays on your device. UnderSlide sends images of visible slides to Alibaba Cloud Model Studio in Beijing, China, and uses the same service to create study tools from the explanations. Avoid private or confidential material. [Privacy notice](https://underslide.com/en/privacy)
+
+This repository documents the public website. I maintain the application source code privately.
 
 ## Teaching material credits
 
